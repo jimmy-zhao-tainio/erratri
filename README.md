@@ -43,11 +43,3 @@ The [boolean kernel](Boolean.Operation) splits faces at intersections, selects t
 [`IntegerConformingDelaunay.Run`](Boolean.Triangulation.Triangulator/IntegerConformingDelaunay.cs) triangulates coplanar integer points with constrained segments. It preserves input vertices and can split constraints at interior lattice points. An unrecoverable constraint fails the operation.
 
 ![Constrained triangulation of concentric orbit rings](constrained_triangulator_fast.png)
-
-## More examples
-
-- [Sphere booleans](Demo.Boolean.Mesh) shows union, intersection, and both differences on the same pair of spheres.
-- [Cheese](Demo.Boolean.Mesh.Cheese) cuts intersecting tunnels and spherical cavities through a block.
-- [Lofted shell](Demo.Loft.Shell) joins planar polygon sections into a hollow, twisted solid.
-- [Pipe junction](Demo.Boolean.Mesh.PipeJunction) joins two hollow cylinders.
-- [Curved keyboard column](Demo.Keyboard.Column) builds three MX switch mounts along a curve.
