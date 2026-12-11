@@ -32,6 +32,8 @@ world.Add(new DifferenceAB(a, b));
 world.Save("difference.stl");
 ```
 
+![Four boolean operations on two spheres](boolean_mesh.png)
+
 ## Geometry on ℤ³
 
 Mesh vertices are integer triples. Construction steps such as rotations can use floating-point arithmetic and round the result back to the lattice. Shapes expose triangle meshes, and STL export can scale grid units to a physical unit such as millimetres.
